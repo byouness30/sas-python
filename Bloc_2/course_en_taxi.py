@@ -2,7 +2,7 @@
 prix_au_compteur = float(input("Prix au compteur : "))      # 1. On demande le prix au compteur et on le convertit en float
 heure = int(input("Heure (0 à 23) : "))                     # 2. On demande l'heure et on la convertit en int
 if prix_au_compteur < 0:                                    # 3. On vérifie si le prix au compteur est valide (positif)
-    print("Erreur : prix invalide")                                  # 4. Si ce n'est pas le cas, on affiche un message d'erreur
+    print("Erreur : prix invalide")                         # 4. Si ce n'est pas le cas, on affiche un message d'erreur
     exit()                                                  # 5. On quitte le programme
 elif heure < 0 or heure > 23:                               # 3. On vérifie si l'heure est valide (entre 0 et 23)
     print("Erreur : heure invalide")                                 # 4. Si ce n'est pas le cas, on affiche un message d'erreur
