@@ -12,5 +12,4 @@ for i in range(1, hauteur + 1):           # 2. On répète pour chaque ligne, de
 #   ***
 #  *****
 # *******
-#
 
